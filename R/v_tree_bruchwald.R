@@ -87,7 +87,7 @@ v_tree_bruchwald = function(plot_id, tree_id, species, age, layer, dbh, height, 
 
     # function calculating V for MD, OS, GB, TP, LP, CZR -------------------------
 
-    V2 = function(species, dbh, h){
+    V2 = function(species, dbh, height){
 
       if (species == 'MD') {
         a = -0.00202663 + 0.000351243 * dbh

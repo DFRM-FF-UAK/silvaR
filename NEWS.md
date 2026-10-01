@@ -30,6 +30,18 @@ literature.
   `only_measured_h = TRUE`. Only code calling `quad_dbh()` with
   `only_measured_h = FALSE` will see different numbers.
 
+## Bug fixes
+
+* `v_tree_bruchwald()`: the internal helper `V2()` (species MD, OS, GB, TP, LP,
+  CZR) declared its height argument as `h`, while its equations used `height`.
+  R therefore took `height` from the enclosing function, i.e. the heights of all
+  trees in the call, and each tree got the volume computed with its own DBH and
+  the height of the first tree in the call. The argument is now named `height`.
+
+  **This changes returned values.** Volumes of these species computed with
+  earlier versions are wrong whenever more than one tree was passed in a call;
+  single-tree calls and species handled by `V1()` are unaffected.
+
 ## Improvements
 
 * `th_calc()` accepts rasters finer than 1 m. Such input previously aborted
