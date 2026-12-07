@@ -5,7 +5,7 @@
 \alias{olkusz_v2}
 \title{Example dataset: Stand-level data for height growth modelling}
 \format{
-A data frame with 100 rows and 6 variables:
+A data frame with 1001 rows and 6 variables:
 \describe{
 \item{stand_id}{Unique ID of the plot}
 \item{species}{Tree species in Polish abbreviations}
