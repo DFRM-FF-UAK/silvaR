@@ -5,7 +5,7 @@
 #' global or region-specific parameters (Polish natural forest regions I-VIII).
 #'
 #' @param age tree stand age (years)
-#' @param height tree stand top height (m)
+#' @param height mean stand height (m)
 #' @param species species - Abbreviation: 'BK', 'OL', 'MD', 'BRZ', 'DB', 'ŚW',
 #'  'JD', 'SO'
 #' @param region Natural region - Abbreviation: 'I, 'II', 'III', 'IV', 'V', 'VI',

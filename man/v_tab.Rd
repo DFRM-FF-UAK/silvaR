@@ -9,7 +9,7 @@ v_tab(age, height, species)
 \arguments{
 \item{age}{tree stand age (years)}
 
-\item{height}{tree stand top height (m)}
+\item{height}{mean stand height (m)}
 
 \item{species}{species - Abbreviation: 'BK', 'OL', 'MD', 'BRZ', 'DB', 'ŚW',
 'JD', 'SO'}

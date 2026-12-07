@@ -12,7 +12,7 @@
 #' Warszawa: Państwowe Wydawnictwo Rolnicze i Leśne.
 #'
 #' @param age tree stand age (years)
-#' @param height tree stand top height (m)
+#' @param height mean stand height (m)
 #' @param species species - Abbreviation: 'BK', 'OL', 'MD', 'BRZ', 'DB', 'ŚW',
 #'  'JD', 'SO'
 #'
