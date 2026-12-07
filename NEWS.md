@@ -1,3 +1,26 @@
+# silvaR 1.0.1
+
+## Bug fixes
+
+* `v_tree_bruchwald()`: the internal helper `V2()` (species MD, OS, GB, TP, LP,
+  CZR) declared its height argument as `h`, while its equations used `height`.
+  R therefore took `height` from the enclosing function, i.e. the heights of all
+  trees in the call, and each tree got the volume computed with its own DBH and
+  the height of the first tree in the call. The argument is now named `height`,
+  and regression tests have been added.
+
+  **This changes returned values.** Volumes of these species computed with
+  earlier versions are wrong whenever more than one tree was passed in a call;
+  single-tree calls and species handled by `V1()` are unaffected.
+
+## Documentation
+
+* `tvp()` and `v_tab()` now describe the `height` argument as mean stand
+  height, consistent with Socha et al. (2026), instead of stand top height.
+* `olkusz_v2`: the dataset description now gives the correct number of rows
+  (1001 instead of 100).
+
+
 # silvaR 1.0.0
 
 First numbered release. Earlier work carried the devtools placeholder
@@ -29,18 +52,6 @@ literature.
   are `h_tree()` and `v_tree_bruchwald()`, which both call `quad_dbh()` with
   `only_measured_h = TRUE`. Only code calling `quad_dbh()` with
   `only_measured_h = FALSE` will see different numbers.
-
-## Bug fixes
-
-* `v_tree_bruchwald()`: the internal helper `V2()` (species MD, OS, GB, TP, LP,
-  CZR) declared its height argument as `h`, while its equations used `height`.
-  R therefore took `height` from the enclosing function, i.e. the heights of all
-  trees in the call, and each tree got the volume computed with its own DBH and
-  the height of the first tree in the call. The argument is now named `height`.
-
-  **This changes returned values.** Volumes of these species computed with
-  earlier versions are wrong whenever more than one tree was passed in a call;
-  single-tree calls and species handled by `V1()` are unaffected.
 
 ## Improvements
 
